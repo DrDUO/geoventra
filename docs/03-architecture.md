@@ -118,8 +118,10 @@ sequenceDiagram
     API->>DB: Save record and evidence
     API-->>App: Verified, or recorded for review
   end
-  
-## 6. Deployment view
+```
+
+
+## 5. Deployment view
 
 ```mermaid
 flowchart LR
@@ -141,7 +143,7 @@ flowchart LR
 
 The Android app is a thin native shell that opens the live site, so there is **one server-side codebase** for every client.
 
-## 7. Security and privacy controls
+## 6. Security and privacy controls
 
 | Area | Control |
 |---|---|
@@ -155,7 +157,7 @@ The Android app is a thin native shell that opens the live site, so there is **o
 
 See [Limitations and roadmap](06-limitations-and-roadmap.md) for items that should be reviewed before wide rollout.
 
-## 8. Scalability notes (design considerations)
+## 7. Scalability notes (design considerations)
 
 These are design considerations for large classes, to be confirmed by load testing in the pilot.
 
