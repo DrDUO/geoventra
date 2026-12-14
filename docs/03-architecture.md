@@ -118,69 +118,7 @@ sequenceDiagram
     API->>DB: Save record and evidence
     API-->>App: Verified, or recorded for review
   end
-```
-
-## 5. Data model
-
-```mermaid
-erDiagram
-  LECTURERS ||--o{ ATTENDANCE_SESSIONS : creates
-  ATTENDANCE_SESSIONS ||--o{ COURSE_ATTENDANCE : receives
-  STUDENTS ||--o{ COURSE_ATTENDANCE : submits
-
-  LECTURERS {
-    int id PK
-    string staff_id UK
-    string name
-    string password "hashed"
-  }
-  STUDENTS {
-    int id PK
-    string matric UK
-    string lastname
-    string othernames
-    string faculty
-    string department
-    string email
-    string phone
-    string picture "photo path"
-    text facial_coordinate "128-value face vector"
-    string qr_token UK "random 128-bit token"
-  }
-  ATTENDANCE_SESSIONS {
-    int id PK
-    string attendance_id UK "8 characters"
-    int lecturer_id FK
-    string course_code
-    datetime start_dt
-    datetime end_dt
-    float center_lat
-    float center_lng
-    int radius "metres"
-    string access_code "6 digits"
-    string place "place name"
-    float center_acc "accuracy of captured point"
-    string location_mode "review or strict"
-    string center_source "native or browser"
-  }
-  COURSE_ATTENDANCE {
-    int id PK
-    string attendance_id FK
-    int student_id FK
-    string course_code
-    date date
-    time time
-    string location "latitude,longitude"
-    string loc_status "verified, review, no_location"
-    int distance_m
-    int accuracy_m
-    string loc_source "native or browser"
-    string picture "attendance snapshot"
-  }
-```
-
-The relations above are logical (the application enforces them). A database **unique key on (attendance_id, student_id)** guarantees that a student can mark only once per session, even if two requests arrive together.
-
+  
 ## 6. Deployment view
 
 ```mermaid
