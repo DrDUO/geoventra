@@ -94,6 +94,6 @@ This repository contains **documentation only** (this README and the `docs/` fol
 
 ## Author and licence
 
-- Author / institution: *add your name and institution here*
-- Licence: *add your licence here (for example CC BY 4.0 for the documentation)*
-- Contact: *add contact details here*
+- Author: *Ololade Dosumu, PhD*
+- Version: *2.1*
+- Contact: *dosumuololade.u@gmail.com*
