@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1120" viewBox="0 0 1700 1120"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030a1c"/><stop offset="1" stop-color="#0a2a66"/></linearGradient>
+<radialGradient id="glow" cx="62%" cy="45%" r="55%"><stop offset="0" stop-color="#20e0ff" stop-opacity=".22"/><stop offset="1" stop-color="#20e0ff" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" fill-opacity=".07"/></pattern>
+<linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3eeff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05122e"/><stop offset=".55" stop-color="#0a2a66"/><stop offset="1" stop-color="#0d6efd"/></linearGradient>
+<linearGradient id="btn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b8bff"/><stop offset="1" stop-color="#0d5be0"/></linearGradient>
+<linearGradient id="logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b8bff"/><stop offset="1" stop-color="#0a3f9e"/></linearGradient>
+<linearGradient id="stage" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d6efd"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060b1c"/><stop offset="1" stop-color="#0a2457"/></linearGradient>
+<linearGradient id="live" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset=".55" stop-color="#0a1a3d"/><stop offset="1" stop-color="#0d4fc4"/></linearGradient>
+<linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b8bff"/><stop offset="1" stop-color="#20e0ff"/></linearGradient>
+<clipPath id="cam"><rect x="70" y="562" width="240" height="156" rx="18"/></clipPath>
+<clipPath id="win"><rect x="0" y="0" width="1040" height="660" rx="16"/></clipPath>
+</defs><rect width="100%" height="100%" fill="url(#bg)"/><rect width="100%" height="100%" fill="url(#glow)"/><rect width="100%" height="100%" fill="url(#dots)"/><text x="70" y="92" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="#fff" text-anchor="start">GeoVentra  |  Student: marking attendance</text><text x="72" y="132" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#9db0d6" text-anchor="start">The mobile experience: choose the course, enter the class code, verify the face</text><rect x="72" y="152" width="120" height="5" rx="2.5" fill="#20e0ff"/>
+<ellipse cx="950" cy="1015" rx="330" ry="58" fill="#000" fill-opacity=".10"/><ellipse cx="950" cy="1015" rx="312" ry="52" fill="#000" fill-opacity=".10"/><ellipse cx="950" cy="1015" rx="294" ry="46" fill="#000" fill-opacity=".10"/><ellipse cx="950" cy="1015" rx="276" ry="40" fill="#000" fill-opacity=".10"/><ellipse cx="950" cy="1015" rx="258" ry="34" fill="#000" fill-opacity=".10"/>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 758.22 241.53)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 759.21 241.91)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 760.20 242.30)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 761.19 242.69)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 762.18 243.07)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 763.17 243.46)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 764.16 243.84)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 765.15 244.22)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 766.14 244.61)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 767.13 245.00)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 768.12 245.38)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#1b2f5e" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 769.11 245.76)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 770.10 246.15)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 771.09 246.53)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 772.08 246.92)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 773.07 247.31)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 774.06 247.69)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 775.05 248.07)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 776.04 248.46)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 777.03 248.84)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 778.02 249.23)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 779.01 249.62)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0a1430" /></g>
+<g transform="matrix(0.8272 -0.2112 0 0.8800 780.00 250.00)"><rect x="0" y="0" width="380" height="880" rx="52" fill="#0b1220" stroke="#3b8bff" stroke-width="3" />
+<rect x="10" y="10" width="360" height="860" rx="44" fill="url(#scr)" />
+<rect x="150" y="22" width="80" height="12" rx="6" fill="#05070d" />
+<rect x="24" y="46" width="332" height="62" rx="18" fill="#fff" stroke="#d6e4ff" stroke-width="1" />
+<rect x="34" y="56" width="42" height="42" rx="13" fill="url(#logo)" />
+<g transform="translate(55 74) scale(1.0)"><path d="M0,-10 C-6,-10 -10,-6 -10,0 C-10,7 0,16 0,16 C0,16 10,7 10,0 C10,-6 6,-10 0,-10Z" fill="#fff"/><circle cx="0" cy="-1" r="4" fill="#0d6efd"/></g>
+<text x="88" y="74" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#0a1a3d" text-anchor="start">GeoVentra</text>
+<text x="88" y="92" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#5b6b8c" text-anchor="start">Student portal</text>
+<circle cx="322" cy="77" r="20" fill="url(#logo)" stroke="#0d6efd" stroke-width="2"/>
+<text x="322" y="82" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">AO</text>
+<text x="28" y="146" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#0a1a3d" text-anchor="start">Welcome back, <tspan fill="#0d6efd">Amaka</tspan></text>
+<text x="28" y="168" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" fill="#5b6b8c" text-anchor="start">Mark your attendance for a class that is running now.</text>
+<rect x="26" y="196" width="332" height="650" rx="24" fill="#0a2a66" fill-opacity="0.12" />
+<rect x="24" y="190" width="332" height="650" rx="24" fill="#fff" stroke="#d6e4ff" stroke-width="1" />
+<path d="M24,214 Q24,190 48,190 L332,190 Q356,190 356,214 L356,262 L24,262 Z" fill="url(#hdr)"/>
+<rect x="38" y="203" width="46" height="46" rx="14" fill="#fff" fill-opacity="0.18" />
+<rect x="50" y="215" width="22" height="22" rx="5" fill="none" stroke="#fff" stroke-width="2.4" />
+<path d="M53.8,227 l4.8,4.8 l9.6,-9.6" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="224" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="800" fill="#fff" text-anchor="start">Mark Attendance</text>
+<text x="96" y="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#bcd3ff" text-anchor="start">Three quick steps</text>
+<circle cx="48" cy="296" r="11" fill="url(#btn)"/><text x="48" y="300" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">1</text><text x="66" y="301" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0a1a3d" text-anchor="start">Select course</text>
+<rect x="36" y="314" width="308" height="52" rx="14" fill="#f2f6ff" stroke="#cfe0ff" stroke-width="1.5" />
+<rect x="48" y="331" width="14" height="18" rx="3" fill="none" stroke="#0d6efd" stroke-width="2" />
+<text x="72" y="332" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="600" fill="#0d6efd" text-anchor="start">Course code</text>
+<text x="72" y="354" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0a1a3d" text-anchor="start">CSC 101</text>
+<path d="M316,338 l7,7 l7,-7" stroke="#5b6b8c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="48" cy="402" r="11" fill="url(#btn)"/><text x="48" y="406" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">2</text><text x="66" y="407" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0a1a3d" text-anchor="start">Enter class code</text>
+<rect x="36.0" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="1.6" />
+<text x="58.0" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">4</text>
+<rect x="88.8" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="1.6" />
+<text x="110.8" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">8</text>
+<rect x="141.6" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="1.6" />
+<text x="163.6" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">2</text>
+<rect x="194.39999999999998" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="1.6" />
+<text x="216.39999999999998" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">9</text>
+<rect x="247.2" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="1.6" />
+<text x="269.2" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">1</text>
+<rect x="297.0" y="419" width="50" height="62" rx="16" fill="none" stroke="#0d6efd" stroke-width="6" stroke-opacity=".3"/>
+<rect x="300.0" y="422" width="44" height="56" rx="14" fill="#e6f0ff" stroke="#0d6efd" stroke-width="2.2" />
+<text x="322.0" y="458" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0a1a3d" text-anchor="middle">6</text>
+<text x="36" y="500" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b8c" text-anchor="start">Ask your lecturer for the 6-digit code announced in class.</text>
+<circle cx="48" cy="532" r="11" fill="url(#btn)"/><text x="48" y="536" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">3</text><text x="66" y="537" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="800" fill="#0a1a3d" text-anchor="start">Verify your face</text>
+<rect x="58" y="552" width="264" height="180" rx="28" fill="url(#stage)" />
+<rect x="70" y="562" width="240" height="156" rx="18" fill="#1a2536" />
+<g clip-path="url(#cam)"><rect x="70" y="562" width="240" height="70" fill="#2a3a55" fill-opacity=".6"/><path d="M140,718 Q140,676 190,676 Q240,676 240,718 Z" fill="#0d5be0"/><ellipse cx="190" cy="638" rx="24" ry="29" fill="#7b4b33"/><path d="M166,632 Q166,604 190,604 Q214,604 214,632 Q205,618 190,618 Q175,618 166,632 Z" fill="#111"/><circle cx="181" cy="640" r="2.4" fill="#111"/><circle cx="199" cy="640" r="2.4" fill="#111"/><path d="M181,652 Q190,659 199,652" stroke="#3a1d12" stroke-width="2.2" fill="none" stroke-linecap="round"/><path fill-rule="evenodd" d="M70,562 h240 v156 h-240 z M248,640 a58,58 0 1,0 -116,0 a58,58 0 1,0 116,0 Z" fill="#000" fill-opacity=".52"/><circle cx="190" cy="640" r="58" fill="none" stroke="#20e070" stroke-width="4"/></g>
+<rect x="70" y="744" width="240" height="28" rx="14" fill="#f2f6ff" stroke="#cfe0ff" stroke-width="1.5" />
+<text x="190" y="763" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#0a1a3d" text-anchor="middle">Great! Tap Capture</text>
+<rect x="36" y="790" width="308" height="46" rx="14" fill="#0a3f9e" />
+<rect x="36" y="784" width="308" height="46" rx="14" fill="url(#btn)" />
+<rect x="118" y="800" width="20" height="15" rx="3.5" fill="none" stroke="#fff" stroke-width="2.2" />
+<circle cx="128" cy="807.5" r="4" fill="none" stroke="#fff" stroke-width="2.2"/>
+<text x="236" y="813" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">Capture &amp; Mark</text>
+<rect x="150" y="860" width="80" height="6" rx="3" fill="#c9d6ee" /></g>
+<circle cx="110" cy="400" r="22" fill="#3b8bff"/><text x="110" y="407" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="146" y="398" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="start">Pick the active course</text><text x="146" y="424" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#9db0d6" text-anchor="start">Only courses that are running now are listed</text>
+<line x1="486" y1="400" x2="770" y2="360" stroke="#9db0d6" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<circle cx="110" cy="600" r="22" fill="#3b8bff"/><text x="110" y="607" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="146" y="598" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="start">Enter the class code</text><text x="146" y="624" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#9db0d6" text-anchor="start">Six digit boxes with auto-advance and paste</text>
+<line x1="486" y1="600" x2="770" y2="590" stroke="#9db0d6" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<circle cx="110" cy="800" r="22" fill="#3b8bff"/><text x="110" y="807" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="146" y="798" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff" text-anchor="start">Pass the live face check</text><text x="146" y="824" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#9db0d6" text-anchor="start">Liveness, then GPS is read in the background</text>
+<line x1="486" y1="800" x2="770" y2="810" stroke="#9db0d6" stroke-opacity=".5" stroke-dasharray="3 7"/>
+<rect x="1185" y="213" width="270" height="56" rx="14" fill="#000" fill-opacity="0.3" /><rect x="1180" y="205" width="270" height="56" rx="14" fill="#fff" stroke="#d6e4ff" stroke-width="1.5" /><circle cx="1206" cy="233.0" r="13" fill="#20c070"/><path d="M1200.0,234.0 l4.0,4.0 l8.0,-8.0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="1228" y="229" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#0a1a3d" text-anchor="start">Code accepted</text><text x="1228" y="247" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5b6b8c" text-anchor="start">482916</text>
+<rect x="1245" y="478" width="360" height="56" rx="14" fill="#000" fill-opacity="0.3" /><rect x="1240" y="470" width="360" height="56" rx="14" fill="#fff" stroke="#d6e4ff" stroke-width="1.5" /><circle cx="1266" cy="498.0" r="13" fill="#20c070"/><path d="M1260.0,499.0 l4.0,4.0 l8.0,-8.0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="1288" y="494" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#0a1a3d" text-anchor="start">Face verified</text><text x="1288" y="512" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5b6b8c" text-anchor="start">Matched to your registration</text>
+<rect x="1195" y="808" width="360" height="56" rx="14" fill="#000" fill-opacity="0.3" /><rect x="1190" y="800" width="360" height="56" rx="14" fill="#fff" stroke="#d6e4ff" stroke-width="1.5" /><circle cx="1216" cy="828.0" r="13" fill="#20c070"/><path d="M1210.0,829.0 l4.0,4.0 l8.0,-8.0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="1238" y="824" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#0a1a3d" text-anchor="start">Inside class area</text><text x="1238" y="842" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5b6b8c" text-anchor="start">Distance 42 m · GPS ±18 m</text>
+<text x="70" y="1085" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#9db0d6" text-anchor="start">Design render of the student interface (light theme). A dark theme is also available.</text></svg>
