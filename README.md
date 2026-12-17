@@ -110,6 +110,7 @@ This repository contains **documentation only** (this README and the `docs/` fol
 
 ## Author and licence
 
+- © All Rights Reserved_
 - Author: *Ololade Dosumu*
 - Version: *2.1*
 - Contact: *dosumuololade.u@gmail.com*
